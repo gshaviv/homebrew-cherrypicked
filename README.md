@@ -7,14 +7,15 @@ A fast, native Git client for Mac, built for developers. Your history, your pull
 With Homebrew:
 
 ```bash
-brew tap gshaviv/cherrypickedapp https://github.com/gshaviv/CherryPickedApp
-brew trust gshaviv/cherrypickedapp
-brew install --cask cherrypicked
+brew trust gshaviv/cherrypicked
+brew install --cask gshaviv/cherrypicked/cherrypicked
 ```
+
+Homebrew asks you to trust a tap that isn't one of its own before installing from it; this one holds only CherryPicked.
 
 Update with `brew upgrade --cask cherrypicked`.
 
-Or download `CherryPicked.zip` from the [latest release](https://github.com/gshaviv/CherryPickedApp/releases/latest), unzip it and move CherryPicked to Applications. It's signed with a Developer ID and notarized by Apple, and needs macOS 26 (Tahoe) or later.
+Or download `CherryPicked.zip` from the [latest release](https://github.com/gshaviv/homebrew-cherrypicked/releases/latest), unzip it and move CherryPicked to Applications. It's signed with a Developer ID and notarized by Apple, and needs macOS 26 (Tahoe) or later.
 
 ## Highlights
 
