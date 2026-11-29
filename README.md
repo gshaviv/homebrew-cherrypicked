@@ -8,6 +8,7 @@ This repository holds CherryPicked's releases and its Homebrew cask.
 
 ```bash
 brew tap gshaviv/cherrypickedapp https://github.com/gshaviv/CherryPickedApp
+brew trust gshaviv/cherrypickedapp
 brew install --cask cherrypicked
 ```
 
